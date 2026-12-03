@@ -5,7 +5,7 @@ to a Google Form / Typeform with this structure; do not reorder sections.
 
 ## Section 1 — Consent
 
-See `consent-v1.md`. One checkbox, required.
+See `consent.md`. One checkbox, required.
 
 ## Section 2 — Demographics (~30s)
 
@@ -20,14 +20,14 @@ See `consent-v1.md`. One checkbox, required.
 Each item is shown as:
 - a header: "Repository {{letter}}" (A/B/C, re-randomized per respondent —
   never reveals the underlying repo identity or which pool slot it came from),
-- the commit-graph snippet (blinded — see `assignment-protocol-v1.md`),
+- the commit-graph snippet (blinded; the assignment protocol document is not part of this repo),
 - the analytics panel (blinded — repo name/owner/contributor names stripped,
   real dates and counts kept).
 
 Questions per item (identical wording every time — fixed task, not rotated):
 
 1. "On a scale of 1-5, how well-managed does this repository appear?" (1-5,
-   per the scale in `rater-guide-v1.md`)
+   per the scale in `rater-guide.md`)
 2. "Which label best fits?" (single choice: healthy_active / stable_mature /
    chaotic_active / neglected / abandoned_or_deprecated / insufficient_evidence)
 3. "How confident are you in this rating?" (0-1 slider or 5-point bucket)
@@ -49,5 +49,5 @@ Questions per item (identical wording every time — fixed task, not rotated):
 
 If pilot timing on the first ~5 respondents runs over 7 minutes with 3 items,
 drop to 2 items per respondent and increase total respondent count instead
-(per `assignment-protocol-v1.md` Section 2, this keeps per-repo rating counts
-roughly stable).
+(this keeps per-repo rating counts roughly stable; the assignment protocol
+document is not part of this repo).
