@@ -1,9 +1,8 @@
 # Survey Rater Guide v1
 
-Trimmed for a 5-7 minute, ~30-50 respondent informal survey (Issue #75). This is
-a lighter version of `docs/evaluation/human-rater-guide-v1.md` (which remains
-the rigorous protocol for the 2-3 trained-rater, 40-item gold set used in Paper
-B). Differences from that guide:
+Trimmed for a 5-7 minute, ~30-50 respondent informal survey. This is a lighter
+version of the rigorous human-rater guide used for a 2-3 trained-rater, 40-item
+gold set; that guide is not included in this repo. Differences from it:
 
 - no required evidence bullets (too slow for this format),
 - no pairwise task,
