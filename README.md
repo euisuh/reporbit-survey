@@ -1,6 +1,6 @@
 # RepOrbit Survey
 
-3-4 minute survey on judging open-source repository management quality.
+Materials for a short human-rater survey on how well-managed open-source repositories appear (RepOrbit repository-management study). Each respondent gets one blinded packet (a commit-graph snippet and an analytics panel) and rates it. The repository holds the packets, consent text, rater guide and survey instrument; responses are not included.
 
 ![demo](./demo.gif)
 
@@ -14,3 +14,5 @@ Open **your assigned packet** (the number you were given, e.g. `r007` or `ko007`
 - [Consent](docs/consent.md) · [한국어](docs/consent.ko.md)
 - [Survey instrument](docs/survey-instrument.md)
 - [Rater guide](docs/rater-guide.md)
+
+License: MIT, see [LICENSE](LICENSE).
